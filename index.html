@@ -191,19 +191,13 @@
         /* Research Interests */
         .research-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(2, 1fr);
             gap: 12px;
         }
 
         @media (max-width: 600px) {
             .research-grid {
                 grid-template-columns: 1fr;
-            }
-        }
-
-        @media (min-width: 601px) and (max-width: 700px) {
-            .research-grid {
-                grid-template-columns: repeat(2, 1fr);
             }
         }
 
@@ -566,6 +560,12 @@
             scroll-behavior: smooth;
             font-size: 15px;
         }
+        .focus-topics {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+            gap: 8px;
+        }
+
     </style>
 </head>
 <body>
@@ -592,8 +592,13 @@
 
 
             <div class="highlight">
-                I work on LLMs across pre-training, post-training, and agents.
-                <div style="margin-top: 8px;">Current focus: <strong style="color: #6B4C8A;">agentic LLM training</strong>, see <a href="https://huggingface.co/papers/2601.16206">LLM-in-Sandbox</a> and <a href="https://huggingface.co/papers/2604.26904">ClawGym</a>.</div>
+                I work on LLM training infrastructure, learning algorithms, and synthetic data.
+                <div style="margin-top: 8px;">
+                    My current focus is on building <strong style="color: #6B4C8A;">Agentic RL infrastructure</strong>, including
+                    <a href="https://huggingface.co/papers/2601.16206">general agentic RL</a>,
+                    <a href="https://programlab.blog/">multi-agent RL</a>, and
+                    <a href="https://arxiv.org/abs/2604.26904">black-box agent RL</a>.
+                </div>
             </div>
 
             <div class="contact-links">
@@ -609,54 +614,38 @@
 
     <!-- Research Interests -->
     <section class="section" id="research">
-        <h2>Current focus: agentic LLM training</h2>
-        <div class="research-grid">
+        <h2>Current Focus: Agentic RL Infra</h2>
+        <div class="focus-topics">
             <div class="research-card">
-                <h3>Agent harness</h3>
-                <div class="papers">
-                    <a href="https://arxiv.org/abs/2601.16206">LLM-in-Sandbox</a>
-                </div>
+                <h3>General Agentic RL</h3>
+                <div class="papers"><a href="https://huggingface.co/papers/2601.16206">LLM-in-Sandbox</a></div>
             </div>
             <div class="research-card">
-                <h3>Agentic RL infra</h3>
-                <div class="papers">
-                    <a href="https://arxiv.org/abs/2601.16206">LLM-in-Sandbox-RL</a>
-                    <a href="https://arxiv.org/abs/2604.26904">ClawGym</a>
-                </div>
+                <h3>Multi-Agent RL</h3>
+                <div class="papers"><a href="https://programlab.blog/">ProgramLab</a></div>
             </div>
             <div class="research-card">
-                <h3>RL algorithms</h3>
-                <div class="papers">
-                    <a href="https://arxiv.org/abs/2506.14758">Reasoning with Exploration</a>
-                    <a href="https://huggingface.co/papers/2509.15207">FlowRL</a>
-                </div>
+                <h3>Black-Box Agent RL</h3>
+                <div class="papers"><a href="https://arxiv.org/abs/2604.26904">ClawGym</a></div>
             </div>
         </div>
 
-        <h2 style="margin-top: 32px;">Other directions</h2>
+        <h2 style="margin-top: 32px;">Other Directions</h2>
         <div class="research-grid">
             <div class="research-card">
-                <h3>Pre-training &amp; Mid-training</h3>
-                <div class="papers">
-                    <a href="https://huggingface.co/papers/2406.14491">Instruction Pre-Train</a>
-                    <a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Bi_VL-Match_Enhancing_Vision-Language_Pretraining_with_Token-Level_and_Instance-Level_Matching_ICCV_2023_paper.pdf">VL-Match</a>
-                </div>
-            </div>
-            <div class="research-card">
-                <h3>Post-training &amp; Adaptation</h3>
-                <div class="papers">
-                    <a href="https://huggingface.co/papers/2309.09530">AdaptLLM</a>
-                    <a href="https://arxiv.org/abs/2411.19930">AdaMLLM</a>
-                    <a href="https://aclanthology.org/2022.findings-emnlp.163/">SODA</a>
-                </div>
-            </div>
-            <div class="research-card">
-                <h3>Synthetic data</h3>
+                <h3>Synthetic Data</h3>
                 <div class="papers">
                     <a href="https://huggingface.co/papers/2406.14491">Instruction Pre-Train</a>
                     <a href="https://huggingface.co/papers/2309.09530">AdaptLLM</a>
                     <a href="https://arxiv.org/abs/2411.19930">AdaMLLM</a>
                     <a href="https://arxiv.org/abs/2412.14689">ToEdit</a>
+                </div>
+            </div>
+            <div class="research-card">
+                <h3>RL Algorithms</h3>
+                <div class="papers">
+                    <a href="https://arxiv.org/abs/2506.14758">Reasoning with Exploration</a>
+                    <a href="https://huggingface.co/papers/2509.15207">FlowRL</a>
                 </div>
             </div>
         </div>
@@ -686,11 +675,11 @@
         <h3 style="font-size: 1.2rem; color: #6B4C8A; margin-bottom: 12px; font-weight: 600;">Experience</h3>
         <div class="edu-timeline">
             <div class="edu-item">
-                <div><span class="edu-degree">Research Student,</span> <span class="edu-school">GenAI Group, Microsoft Research</span> <span class="edu-year">(2021 – Present)</span></div>
+                <div><span class="edu-degree">Research Student,</span> <span class="edu-school">GenAI Group, Microsoft Research</span> <span class="edu-year">(2021–2023; 2025–Present)</span></div>
                 <div class="edu-advisor">Advisors: <a href="https://buaahsh.github.io">Shaohan Huang</a> &amp; <a href="https://thegenerality.com">Furu Wei</a></div>
             </div>
             <div class="edu-item">
-                <div><span class="edu-degree">Research Assistant,</span> <span class="edu-school">CoAI Group, Tsinghua University</span> <span class="edu-year">(2023 – 2024)</span></div>
+                <div><span class="edu-degree">Research Assistant,</span> <span class="edu-school">CoAI Group, Tsinghua University</span> <span class="edu-year">(2023)</span></div>
                 <div class="edu-advisor">Advisors: <a href="https://t1101675.github.io">Yuxian Gu</a> &amp; <a href="https://scholar.google.com/citations?user=P1jPSzMAAAAJ&hl=zh-CN">Minlie Huang</a></div>
             </div>
             <div class="edu-item">
@@ -716,7 +705,7 @@
                 <div class="pub-title">Computer Environments Elicit General Agentic Intelligence in LLMs</div>
                 <div class="pub-authors"><strong>Daixuan Cheng</strong>, Shaohan Huang, Yuxian Gu, Huatong Song, Guoxin Chen, Li Dong, Wayne Xin Zhao, Ji-Rong Wen, Furu Wei</div>
                 <div class="pub-venue">
-                    arXiv preprint, 2026 &mdash; General/Code Agent<br>
+                    arXiv preprint, 2026 &mdash; General/Code Agent, RL<br>
                     <span class="pub-highlight">Coding Agents are General Agents</span> · <a href="https://huggingface.co/papers/2601.16206" class="pub-highlight">🤗 #1 Paper of the Day</a> · <a href="https://www.youtube.com/shorts/9sjjLT2qyBE" class="pub-highlight">YouTube 300K+ views</a>
                 </div>
                 <div class="pub-links">
@@ -729,13 +718,25 @@
                 </div>
             </div>
 
+            <div class="pub-item">
+                <div class="pub-title">ProgramLab: Train Single and Multi Agents to Rebuild Programs with RL</div>
+                <div class="pub-authors">Yao Tang<sup>+</sup>, <strong>Daixuan Cheng<sup>+</sup></strong>, Li Dong, Zhihao Zhan, Shaohan Huang, Jiatao Gu, Furu Wei</div>
+                <div class="pub-venue">
+                    Blog, 2026 &mdash; Multi-Agent RL<br>
+                    <span class="pub-highlight">My role: built the RL infrastructure for single-agent and multi-agent program rebuilding.</span>
+                </div>
+                <div class="pub-links">
+                    <a href="https://programlab.blog/">Project</a>
+                </div>
+            </div>
+
             <!-- Paper 2 -->
             <div class="pub-item">
                 <div class="pub-title">ClawGym: A Scalable Framework for Building Effective Claw Agents</div>
                 <div class="pub-authors">Fei Bai*, Huatong Song*, Shuang Sun*, <strong>Daixuan Cheng</strong>, Yike Yang, Chuan Hao, Renyuan Li, Feng Chang, Yuan Wei, Ran Tao, Bryan Dai, Jian Yang, Wayne Xin Zhao, Ji-Rong Wen</div>
                 <div class="pub-venue">
                     arXiv preprint, 2026 &mdash; Agentic data collection, training infra and evaluation benchmark<br>
-                    <span class="pub-highlight">My role: built the black-box agentic RL pipeline for OpenClaw</span>
+                    <span class="pub-highlight">My role: built the black-box agentic RL pipeline</span>
                 </div>
                 <div class="pub-links">
                     <a href="https://arxiv.org/abs/2604.26904">PDF</a>
@@ -893,13 +894,13 @@
         <h2>Honors &amp; Community Impact</h2>
         <div class="award-list">
             <div class="award-item">
-                <span class="award-text"><strong>Academic impact:</strong><br>700+ citations on 1st-author papers (2 with 200+)<br>Most Influential Paper of AAAI 2026 (1st-author)</span>
+                <span class="award-text"><strong>Academic impact:</strong><br>~1,000 citations on 1st-author papers (2 with 200+)<br>Most Influential Paper of AAAI 2026 (1st-author)</span>
             </div>
             <div class="award-item">
                 <span class="award-text"><strong>Open-source impact:</strong><br>🤗 HuggingFace Top Contributor<br>Released models / datasets with 800K+ downloads</span>
             </div>
             <div class="award-item">
-                <span class="award-text"><strong>Service:</strong><br>Outstanding Reviewer of EMNLP 2025 (Top 0.5%)<br>Reviewer for ICLR, NeurIPS, ACL, etc.</span>
+                <span class="award-text"><strong>Service:</strong><br>Outstanding Reviewer of EMNLP 2025 (Top 0.5%)</span>
             </div>
             <div class="award-item">
                 <span class="award-text"><strong>Scholarship:</strong><br>1st Place in PhD Entrance Exam (Preliminary), GSAI, RUC<br>National Scholarship for Master Students (Top 1%)<br>1st Prize in National English Competition (Top 0.5%)</span>
